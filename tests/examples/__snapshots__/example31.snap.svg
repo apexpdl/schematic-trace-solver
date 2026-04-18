@@ -1,0 +1,135 @@
+<svg width="640" height="640" viewBox="0 0 640 640" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="white" />
+  <g>
+    <circle data-type="point" data-label="U1.1
+x-" data-x="-0.5" data-y="0.55" cx="69.47368421052633" cy="192.28070175438597" r="3" fill="hsl(319, 100%, 50%, 0.8)" />
+  </g>
+  <g>
+    <circle data-type="point" data-label="U1.2
+x-" data-x="-0.5" data-y="0.45" cx="69.47368421052633" cy="202.10526315789474" r="3" fill="hsl(320, 100%, 50%, 0.8)" />
+  </g>
+  <g>
+    <circle data-type="point" data-label="U2.1
+x+" data-x="4.5" data-y="0.55" cx="560.7017543859649" cy="192.28070175438597" r="3" fill="hsl(200, 100%, 50%, 0.8)" />
+  </g>
+  <g>
+    <circle data-type="point" data-label="U2.2
+x+" data-x="4.5" data-y="0.45" cx="560.7017543859649" cy="202.10526315789474" r="3" fill="hsl(201, 100%, 50%, 0.8)" />
+  </g>
+  <g>
+    <circle data-type="point" data-label="C1.1
+y+" data-x="1.8" data-y="-1.5" cx="295.4385964912281" cy="393.68421052631584" r="3" fill="hsl(121, 100%, 50%, 0.8)" />
+  </g>
+  <g>
+    <circle data-type="point" data-label="C1.2
+y+" data-x="2.2" data-y="-1.5" cx="334.73684210526324" cy="393.68421052631584" r="3" fill="hsl(122, 100%, 50%, 0.8)" />
+  </g>
+  <g>
+    <circle data-type="point" data-label="" data-x="-0.6499999999999999" data-y="0.55" cx="54.73684210526318" cy="192.28070175438597" r="3" fill="hsl(40, 100%, 50%, 0.9)" />
+  </g>
+  <g>
+    <circle data-type="point" data-label="" data-x="4.8" data-y="0.4500000000000002" cx="590.1754385964912" cy="202.10526315789474" r="3" fill="hsl(40, 100%, 50%, 0.9)" />
+  </g>
+  <g>
+    <polyline data-points="-0.5,0.55 4.5,0.55" data-type="line" data-label="" points="69.47368421052633,192.28070175438597 560.7017543859649,192.28070175438597" fill="none" stroke="hsl(157, 100%, 50%, 0.8)" stroke-width="1" stroke-dasharray="4 2" />
+  </g>
+  <g>
+    <polyline data-points="-0.5,0.55 1.8,-1.5" data-type="line" data-label="" points="69.47368421052633,192.28070175438597 295.4385964912281,393.68421052631584" fill="none" stroke="hsl(157, 100%, 50%, 0.8)" stroke-width="1" stroke-dasharray="4 2" />
+  </g>
+  <g>
+    <polyline data-points="4.5,0.55 1.8,-1.5" data-type="line" data-label="" points="560.7017543859649,192.28070175438597 295.4385964912281,393.68421052631584" fill="none" stroke="hsl(157, 100%, 50%, 0.8)" stroke-width="1" stroke-dasharray="4 2" />
+  </g>
+  <g>
+    <polyline data-points="-0.5,0.45 4.5,0.45" data-type="line" data-label="" points="69.47368421052633,202.10526315789474 560.7017543859649,202.10526315789474" fill="none" stroke="hsl(237, 100%, 50%, 0.8)" stroke-width="1" stroke-dasharray="4 2" />
+  </g>
+  <g>
+    <polyline data-points="-0.5,0.45 2.2,-1.5" data-type="line" data-label="" points="69.47368421052633,202.10526315789474 334.73684210526324,393.68421052631584" fill="none" stroke="hsl(237, 100%, 50%, 0.8)" stroke-width="1" stroke-dasharray="4 2" />
+  </g>
+  <g>
+    <polyline data-points="4.5,0.45 2.2,-1.5" data-type="line" data-label="" points="560.7017543859649,202.10526315789474 334.73684210526324,393.68421052631584" fill="none" stroke="hsl(237, 100%, 50%, 0.8)" stroke-width="1" stroke-dasharray="4 2" />
+  </g>
+  <g>
+    <polyline data-points="-0.5,0.55 -0.7999999999999999,0.55 -0.7999999999999999,-1.1 1.7999999999999998,-1.1 1.7999999999999998,-1.5" data-type="line" data-label="" points="69.47368421052633,192.28070175438597 40.000000000000014,192.28070175438597 40.000000000000014,354.3859649122807 295.43859649122805,354.3859649122807 295.43859649122805,393.68421052631584" fill="none" stroke="purple" stroke-width="1" />
+  </g>
+  <g>
+    <polyline data-points="4.5,0.5499999999999998 4.6000000000000005,0.5499999999999998 4.6000000000000005,-1.1 1.8,-1.1 1.8,-1.5" data-type="line" data-label="" points="560.7017543859649,192.28070175438597 570.5263157894738,192.28070175438597 570.5263157894738,354.3859649122807 295.4385964912281,354.3859649122807 295.4385964912281,393.68421052631584" fill="none" stroke="purple" stroke-width="1" />
+  </g>
+  <g>
+    <polyline data-points="4.5,0.4500000000000002 4.8,0.4500000000000002 4.8,-0.9 2.2,-0.9 2.2,-1.5" data-type="line" data-label="" points="560.7017543859649,202.10526315789474 590.1754385964912,202.10526315789474 590.1754385964912,334.7368421052632 334.73684210526324,334.7368421052632 334.73684210526324,393.68421052631584" fill="none" stroke="purple" stroke-width="1" />
+  </g>
+  <g>
+    <polyline data-points="-0.5,0.45 -0.6,0.45 -0.6,-0.9 2.2,-0.9 2.2,-1.5" data-type="line" data-label="" points="69.47368421052633,202.10526315789474 59.64912280701756,202.10526315789474 59.64912280701756,334.7368421052632 334.73684210526324,334.7368421052632 334.73684210526324,393.68421052631584" fill="none" stroke="purple" stroke-width="1" />
+  </g>
+  <g>
+    <rect data-type="rect" data-label="U1" data-x="0" data-y="0" x="69.47368421052633" y="167.71929824561403" width="98.24561403508773" height="157.19298245614038" fill="hsl(164, 100%, 50%, 0.8)" stroke="black" stroke-width="0.010178571428571427" />
+  </g>
+  <g>
+    <rect data-type="rect" data-label="U2" data-x="4" data-y="0" x="462.4561403508772" y="167.71929824561403" width="98.24561403508773" height="157.19298245614038" fill="hsl(165, 100%, 50%, 0.8)" stroke="black" stroke-width="0.010178571428571427" />
+  </g>
+  <g>
+    <rect data-type="rect" data-label="C1" data-x="2" data-y="-2" x="290.5263157894737" y="393.68421052631584" width="49.12280701754389" height="98.24561403508767" fill="hsl(326, 100%, 50%, 0.8)" stroke="black" stroke-width="0.010178571428571427" />
+  </g>
+  <g>
+    <rect data-type="rect" data-label="" data-x="-0.6499999999999999" data-y="0.775" x="44.91228070175441" y="148.0701754385965" width="19.649122807017534" height="44.21052631578948" fill="hsl(40, 100%, 50%, 0.35)" stroke="black" stroke-width="0.010178571428571427" />
+  </g>
+  <g>
+    <rect data-type="rect" data-label="" data-x="4.8" data-y="0.6750000000000002" x="580.3508771929826" y="157.89473684210526" width="19.64912280701742" height="44.21052631578948" fill="hsl(40, 100%, 50%, 0.35)" stroke="black" stroke-width="0.010178571428571427" />
+  </g>
+  <g id="crosshair" style="display: none">
+    <line id="crosshair-h" y1="0" y2="640" stroke="#666" stroke-width="0.5" />
+    <line id="crosshair-v" x1="0" x2="640" stroke="#666" stroke-width="0.5" /><text id="coordinates" font-family="monospace" font-size="12" fill="#666"></text>
+  </g>
+  <script>
+    <![CDATA[
+    document.currentScript.parentElement.addEventListener('mousemove', (e) => {
+      const svg = e.currentTarget;
+      const rect = svg.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      const crosshair = svg.getElementById('crosshair');
+      const h = svg.getElementById('crosshair-h');
+      const v = svg.getElementById('crosshair-v');
+      const coords = svg.getElementById('coordinates');
+
+      crosshair.style.display = 'block';
+      h.setAttribute('x1', '0');
+      h.setAttribute('x2', '640');
+      h.setAttribute('y1', y);
+      h.setAttribute('y2', y);
+      v.setAttribute('x1', x);
+      v.setAttribute('x2', x);
+      v.setAttribute('y1', '0');
+      v.setAttribute('y2', '640');
+
+      // Calculate real coordinates using inverse transformation
+      const matrix = {
+        "a": 98.24561403508773,
+        "c": 0,
+        "e": 118.59649122807019,
+        "b": 0,
+        "d": -98.24561403508773,
+        "f": 246.31578947368422
+      };
+      // Manually invert and apply the affine transform
+      // Since we only use translate and scale, we can directly compute:
+      // x' = (x - tx) / sx
+      // y' = (y - ty) / sy
+      const sx = matrix.a;
+      const sy = matrix.d;
+      const tx = matrix.e;
+      const ty = matrix.f;
+      const realPoint = {
+        x: (x - tx) / sx,
+        y: (y - ty) / sy // Flip y back since we used negative scale
+      }
+
+      coords.textContent = `(${realPoint.x.toFixed(2)}, ${realPoint.y.toFixed(2)})`;
+      coords.setAttribute('x', (x + 5).toString());
+      coords.setAttribute('y', (y - 5).toString());
+    });
+    document.currentScript.parentElement.addEventListener('mouseleave', () => {
+      document.currentScript.parentElement.getElementById('crosshair').style.display = 'none';
+    });
+    ]]>
+  </script>
+</svg>
